@@ -2214,10 +2214,10 @@ def user_history():
         history=history
     )    
 # ============================================================
-# DATABASE CREATION
+# DATABASE INITIALIZATION
 # ============================================================
 
-if __name__ == "__main__":
+def initialize_database():
 
     from models import (
         User,
@@ -2232,6 +2232,16 @@ if __name__ == "__main__":
         db.create_all()
 
         create_admin()
+
+
+initialize_database()
+
+
+# ============================================================
+# RUN APPLICATION
+# ============================================================
+
+if __name__ == "__main__":
 
     app.run(
         debug=True
