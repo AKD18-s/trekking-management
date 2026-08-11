@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+instance/trekking.db
+.env
+.venv/
+venv/
